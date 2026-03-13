@@ -1,0 +1,1540 @@
+@charset "UTF-8";
+@font-face {
+  font-family: 'Jost';
+  src: local("Jost-Bold");
+  src: url(../fonts/Jost-Bold.ttf);
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Jost';
+  src: local("Jost-Italic");
+  src: url(../fonts/Jost-Italic.ttf);
+  font-weight: italic;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Jost';
+  src: local("Jost-Regular");
+  src: url(../fonts/Jost-Regular.ttf);
+  font-weight: regular;
+  font-style: normal;
+}
+
+/* line 22, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+* {
+  box-sizing: border-box;
+}
+
+/* line 25, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+html {
+  font-family: 'Jost';
+}
+
+/* line 32, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.container {
+  max-width: 1110px;
+  margin: 0 auto;
+}
+
+/* line 36, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.main-section {
+  background: #FFFFFF;
+  height: 184px;
+  padding-top: 11px;
+  margin-bottom: 31px;
+}
+
+/* line 41, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.main-section__nav-conteiner {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+/* line 46, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.main-section__wrap {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+/* line 50, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.main-section__list {
+  display: flex;
+  flex-direction: row;
+}
+
+/* line 53, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.main-section__number {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+/* line 57, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.main-section__number p {
+  margin-right: 9px;
+  font-size: 12px;
+}
+
+/* line 61, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.main-section__nav-icon img {
+  margin-right: 8.5px;
+}
+
+/* line 63, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.main-section__nav-icon img:last-child {
+  margin: 0px;
+}
+
+/* line 68, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.nav-menu__item {
+  margin-right: 30px;
+  color: #5D6C7B;
+  font-size: 12px;
+}
+
+/* line 73, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.nav-hr {
+  max-width: 1440px;
+  border: none;
+  border-top: 1px solid #ECF3FF;
+  margin-bottom: 29px;
+}
+
+/* line 79, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.search-section {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+/* line 84, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.search-section__header {
+  font-size: 30px;
+  margin-right: 35px;
+  font-weight: bold;
+}
+
+/* line 88, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.search-section__button {
+  width: 114px;
+  height: 40px;
+  background: #6F73EE;
+  border: none;
+  border-radius: 5px;
+  color: #FFFFFF;
+  font-size: 16px;
+  margin-right: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+/* line 101, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.search-section__search {
+  width: 603px;
+  height: 40px;
+  background: #6F73EE;
+  border-radius: 5px;
+  margin-right: 47px;
+}
+
+/* line 107, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.search-section__image {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+/* line 111, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.search-section__image-items {
+  margin-right: 25px;
+  width: 20px;
+}
+
+/* line 114, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.search-section__image-items:last-child {
+  margin-right: 0px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+/* line 119, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.search-section__image-items:last-child img {
+  width: 20px;
+  margin-right: 10px;
+}
+
+/* line 122, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.search-section__image-items:last-child p {
+  font-size: 14px;
+}
+
+/* line 126, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.button__hr {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin-right: 13px;
+}
+
+/* line 131, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.button img {
+  width: 13px;
+  margin-bottom: 2px;
+}
+
+/* line 134, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.button img:last-child {
+  margin: 0px;
+  width: 7px;
+}
+
+/* line 137, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.button_white {
+  width: 177px;
+  height: 53px;
+  background: #FFFFFF;
+  border: none;
+  border-radius: 5px;
+  color: #6F73EE;
+  font-size: 16px;
+}
+
+/* line 145, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.button_white-little {
+  width: 142px;
+  height: 52px;
+  border: 1.3px solid #6F73EE;
+  border-radius: 5px;
+  background: #FFFFFF;
+  color: #6F73EE;
+  font-size: 16px;
+  display: block;
+  margin: 0 auto 100px auto;
+}
+
+/* line 158, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.menu-service__wrapper {
+  max-width: 1440px;
+  height: 40px;
+  background: #F4F7FB;
+  margin: 0 auto;
+}
+
+/* line 164, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.items-service {
+  height: 40px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+/* line 169, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.items-service__item {
+  margin-right: 49.6px;
+  font-size: 14px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+/* line 175, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.items-service__item div {
+  background: #6F73EE;
+  font-size: 10px;
+  height: 20px;
+  margin-left: 8px;
+  color: #FFFFFF;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 300px;
+}
+
+/* line 185, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.items-service__item_big {
+  width: 106px;
+}
+
+/* line 187, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.items-service__item_min {
+  width: 20px;
+}
+
+/* line 189, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.items-service__item:last-child {
+  margin-right: 0px;
+}
+
+/* line 192, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.first-section {
+  min-height: 590px;
+  border-bottom: 1px dashed #5D6C7B;
+}
+
+/* line 195, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.first-section__promo {
+  padding-top: 39px;
+}
+
+/* line 197, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.first-section__image-section {
+  max-width: 1380px;
+  height: 421px;
+  background: #6F73EE;
+  margin: 0 auto;
+  border-radius: 10px;
+  background-image: url(../img/MaskGroup.png);
+  background-repeat: no-repeat;
+  margin-bottom: 30px;
+}
+
+/* line 206, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.first-section__table-new {
+  width: 74px;
+  height: 27px;
+  border: 1px solid #FFFFFF;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #FFFFFF;
+  font-size: 14px;
+  margin-bottom: 36px;
+}
+
+/* line 217, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.first-section__title {
+  margin-bottom: 7px;
+}
+
+/* line 219, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.first-section__text {
+  color: #FFFFFF;
+  font-size: 20px;
+  line-height: 29px;
+  margin-bottom: 25px;
+}
+
+/* line 224, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.first-section__promo-title {
+  margin-bottom: 46px;
+}
+
+/* line 226, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.first-section__benefit-title {
+  margin-bottom: 50px;
+}
+
+/* line 229, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.title-big {
+  font-size: 35px;
+  color: #FFFFFF;
+  line-height: 51px;
+  font-weight: bold;
+}
+
+/* line 235, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.slider-button {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+/* line 239, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.slider-button__arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  height: 26px;
+  width: 26px;
+  border-radius: 100px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  margin-right: 14px;
+}
+
+/* line 249, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.slider-button__arrow:last-child {
+  margin-right: 0px;
+}
+
+/* line 251, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.slider-button__slider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 34px;
+  height: 26px;
+  margin-right: 14px;
+}
+
+/* line 258, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.slider-button__slider-1 {
+  position: absolute;
+  display: block;
+  border-radius: 2px;
+  height: 0px;
+  width: 15px;
+  border: 1px solid #FFFFFF;
+  z-index: 2;
+}
+
+/* line 266, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.slider-button__slider-2 {
+  display: block;
+  border-radius: 2px;
+  height: 0px;
+  width: 34px;
+  border: 1px solid #8E91F2;
+  z-index: 1;
+}
+
+/* line 273, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.slider-button p {
+  font-size: 16px;
+  color: #FFFFFF;
+  margin-right: 14px;
+}
+
+/* line 278, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.benefit-title {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+/* line 282, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.benefit-title__feature {
+  display: flex;
+  flex-direction: row;
+}
+
+/* line 285, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.benefit-title__feature-title {
+  margin-right: 78px;
+  line-height: 25px;
+}
+
+/* line 288, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.benefit-title__feature-title:last-child {
+  margin-right: 0px;
+}
+
+/* line 290, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.benefit-title__feature-title span {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+/* line 294, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.yandex-reviews {
+  width: 190px;
+  height: 76px;
+  border: 1px solid rgba(93, 108, 123, 0.1);
+  border-radius: 5px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding-left: 10px;
+}
+
+/* line 303, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.yandex-reviews__yandex-orange {
+  width: 56px;
+  height: 56px;
+  background: #FC3F1D;
+  border-radius: 5px;
+  box-shadow: 1px 10px 10px 0px rgba(252, 63, 29, 0.14);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 18px;
+}
+
+/* line 314, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.yandex-reviews__text p {
+  font-size: 12px;
+  color: #5D6C7B;
+}
+
+/* line 318, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.yandex-reviews__estimation span {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+/* line 322, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.second-section {
+  padding-top: 18px;
+  margin-bottom: 110px;
+}
+
+/* line 325, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.second-section__title {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+/* line 331, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.second-section__card-scooter {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+/* line 335, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.second-section__mask-grup {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+/* line 340, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.title {
+  font-size: 35px;
+  font-weight: bold;
+}
+
+/* line 344, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.button-nav {
+  min-width: 96px;
+  height: 37px;
+  font-size: 12px;
+  border: none;
+  border-radius: 5px;
+  color: #5D6C7B;
+  background: #F4F7FB;
+  padding: 10px 20px;
+  margin-right: 10px;
+}
+
+/* line 354, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.button-nav:last-child {
+  margin-right: 0px;
+}
+
+/* line 357, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.card-scooter {
+  width: 255px;
+  min-height: 472px;
+  border: 1.5px solid #EAEBED;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+/* line 363, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.card-scooter__image {
+  position: relative;
+  width: 255px;
+  height: 231px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+/* line 369, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.card-scooter__image img {
+  border-radius: 10px 10px 0px 0px;
+  width: 100%;
+  height: 100%;
+}
+
+/* line 373, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.card-scooter__image-xit {
+  position: absolute;
+  width: 41px;
+  height: 25px;
+  top: 10px;
+  left: 10px;
+  background: #EE685F;
+  display: grid;
+  place-items: center;
+  border-radius: 5px;
+}
+
+/* line 383, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.card-scooter__image-xit p {
+  color: #FFFFFF;
+  font-size: 12px;
+}
+
+/* line 386, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.card-scooter__image-hit {
+  position: absolute;
+  width: 63px;
+  height: 25px;
+  top: 10px;
+  left: 10px;
+  display: grid;
+  place-items: center;
+  border-radius: 5px;
+  background: #75D14A;
+}
+
+/* line 396, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.card-scooter__image-hit p {
+  color: #FFFFFF;
+  font-size: 12px;
+}
+
+/* line 400, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.card-scooter__image-balance {
+  position: absolute;
+  width: 35px;
+  height: 35px;
+  top: 10px;
+  right: 10px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50px;
+  display: grid;
+  place-items: center;
+}
+
+/* line 410, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.card-scooter__image-balance img {
+  width: 20px;
+  height: 20px;
+}
+
+/* line 413, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.card-scooter__button {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  background: #FFFFFF;
+  border: none;
+  border-radius: 50px;
+}
+
+/* line 420, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.card-scooter__button img {
+  width: 7px;
+}
+
+/* line 422, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.card-scooter__button_left {
+  top: 100px;
+  left: 10px;
+}
+
+/* line 425, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.card-scooter__button_right {
+  top: 100px;
+  right: 10px;
+}
+
+/* line 428, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.card-scooter__container {
+  padding-left: 24px;
+}
+
+/* line 430, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.card-scooter__title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* line 434, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.card-scooter__specifications {
+  width: 195px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+/* line 440, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.card-scooter__price {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 16px;
+}
+
+/* line 444, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.card-scooter__like-basket {
+  display: flex;
+  flex-direction: row;
+}
+
+/* line 447, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.card-scooter__button-buy {
+  width: 206px;
+  height: 37px;
+  font-size: 12px;
+  background: #6F73EE;
+  border: none;
+  border-radius: 5px;
+  color: #FFFFFF;
+}
+
+/* line 456, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.characteristic-scooter {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+/* line 460, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.characteristic-scooter img {
+  margin-right: 10px;
+}
+
+/* line 462, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.characteristic-scooter p {
+  font-size: 14px;
+  color: #5D6C7B;
+}
+
+/* line 465, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.characteristic-scooter:nth-child(1) {
+  margin-bottom: 16px;
+}
+
+/* line 467, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.characteristic-scooter:nth-child(2) {
+  margin-bottom: 16px;
+}
+
+/* line 470, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.price {
+  margin-right: 28px;
+}
+
+/* line 472, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.price span {
+  display: block;
+  color: #5D6C7B;
+  font-size: 12px;
+  text-decoration-line: line-through;
+  line-height: 17px;
+}
+
+/* line 478, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.price p {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* line 482, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.like-basket {
+  width: 40px;
+  height: 40px;
+  border: 1.3px solid #EAEBED;
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10px;
+}
+
+/* line 491, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.like-basket img {
+  width: 20px;
+  height: 20px;
+}
+
+/* line 494, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.like-basket:last-child {
+  margin-right: 0px;
+}
+
+/* line 497, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.mask-grup {
+  width: 540px;
+  height: 235px;
+  border-radius: 10px;
+  padding: 32px 0 0 40px;
+}
+
+/* line 502, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.mask-grup_left {
+  background-image: url(../img/MaskGroup1.png);
+}
+
+/* line 504, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.mask-grup_right {
+  background-image: url(../img/MaskGroup2.png);
+}
+
+/* line 506, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.mask-grup__container-text {
+  width: 258px;
+}
+
+/* line 508, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.mask-grup__title {
+  font-size: 25px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  line-height: 36px;
+}
+
+/* line 513, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.mask-grup__text {
+  font-size: 16px;
+  margin-bottom: 22px;
+  line-height: 23px;
+}
+
+/* line 517, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.mask-grup__link {
+  text-decoration: none;
+  color: #6F73EE;
+  font-size: 14px;
+}
+
+/* line 522, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.image-info {
+  position: relative;
+  max-width: 1380px;
+  height: 421px;
+  background-image: url(../img/Rectangle161.png);
+  margin: 0 auto;
+}
+
+/* line 528, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.image-info__text {
+  position: absolute;
+  top: 67px;
+  right: 172px;
+  width: 450px;
+  height: 282px;
+}
+
+/* line 534, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.image-info__new {
+  width: 67px;
+  height: 27px;
+  background: #EE685F;
+  border-radius: 5px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 27px;
+}
+
+/* line 542, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.image-info__new p {
+  color: #FFFFFF;
+  font-size: 14px;
+}
+
+/* line 545, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.image-info__title {
+  font-size: 35px;
+  line-height: 51px;
+  font-weight: bold;
+  color: #FFFFFF;
+  margin-bottom: 27px;
+}
+
+/* line 551, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.image-info__button {
+  width: 132px;
+  height: 53px;
+  font-size: 16px;
+  background: #FFFFFF;
+  border: none;
+  border-radius: 5px;
+}
+
+/* line 559, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.third-section {
+  padding-top: 87px;
+}
+
+/* line 561, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.third-section__header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 68px;
+}
+
+/* line 568, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.manager {
+  width: 279px;
+  height: 91px;
+  background: #F4F7FB;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding-left: 10px;
+}
+
+/* line 577, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.manager img {
+  width: 56px;
+  height: 71px;
+  margin-right: 19px;
+}
+
+/* line 582, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.manager__text {
+  font-size: 12px;
+}
+
+/* line 584, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.manager__text p {
+  margin-bottom: 6px;
+}
+
+/* line 586, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.manager__text a {
+  text-decoration: none;
+  color: #6F73EE;
+}
+
+/* line 590, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.cards-product {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* line 593, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.cards-product__image {
+  width: 255px;
+  height: 255px;
+  border-radius: 10px;
+  display: flex;
+  position: relative;
+  margin-right: 30px;
+  margin-bottom: 30px;
+}
+
+/* line 601, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.cards-product__image:nth-child(4) {
+  margin-right: 0px;
+}
+
+/* line 603, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.cards-product__image:nth-last-child(-n+4) {
+  margin-bottom: 50px;
+}
+
+/* line 605, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.cards-product__image:last-child {
+  margin-right: 0px;
+}
+
+/* line 607, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.cards-product__image_robot-vacuum-cleaner {
+  background-image: url(../img/robot-vacuum-cleaner.png);
+}
+
+/* line 609, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.cards-product__image_electric-bike {
+  background-image: url(../img/electric-bike.png);
+}
+
+/* line 611, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.cards-product__image_scales {
+  background-image: url(../img/scales.png);
+}
+
+/* line 614, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.cards-product__text {
+  width: 233px;
+  height: 69px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  position: absolute;
+  bottom: 9px;
+  left: 10px;
+  color: #FFFFFF;
+  padding: 10px 0 0 16px;
+}
+
+/* line 625, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.cards-product__text h5 {
+  font-size: 18px;
+  line-height: 26px;
+}
+
+/* line 628, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.cards-product__text p {
+  font-size: 14px;
+  line-height: 26px;
+}
+
+/* line 632, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.fourth-section {
+  margin-bottom: 100px;
+}
+
+/* line 634, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.fourth-section__container {
+  max-width: 1380px;
+  height: 623px;
+  background: #F4F7FB;
+  margin: 0 auto;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding-left: 28px;
+}
+
+/* line 644, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.fourth-section__left-part {
+  width: 606px;
+  height: 565px;
+  background-image: url(../img/man-3-girl.png);
+  border-radius: 10px;
+  margin-right: 71px;
+}
+
+/* line 651, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.left-part {
+  position: relative;
+}
+
+/* line 653, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.left-part__info {
+  width: 233px;
+  height: 139px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(7px);
+  position: absolute;
+  bottom: 20px;
+  right: 33px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+/* line 665, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.left-part__title {
+  color: #FFFFFF;
+  font-size: 18px;
+  margin-bottom: 5px;
+  margin-left: 21px;
+}
+
+/* line 670, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.left-part__text {
+  color: #FFFFFF;
+  font-size: 14px;
+  line-height: 17px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  margin-left: 21px;
+}
+
+/* line 677, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.left-part__button {
+  width: 233px;
+  height: 42px;
+  background: #6F73EE;
+  border: none;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 22px 0px 22px;
+}
+
+/* line 688, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.left-part__button p {
+  color: #FFFFFF;
+  font-size: 14px;
+}
+
+/* line 693, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.right-part__title {
+  line-height: 51px;
+  margin-bottom: 18px;
+}
+
+/* line 696, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.right-part__text {
+  width: 540px;
+  min-height: 92px;
+  line-height: 23px;
+  margin-bottom: 40px;
+}
+
+/* line 702, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.advantages {
+  width: 540px;
+  height: 204px;
+  background: #FFFFFF;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 21px;
+}
+
+/* line 711, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.advantages__list {
+  margin-bottom: 13px;
+}
+
+/* line 713, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.advantages__header {
+  font-size: 14px;
+  margin-bottom: 13px;
+}
+
+/* line 716, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.advantages__item {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+/* line 719, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.advantages__item img {
+  margin-right: 10px;
+}
+
+/* line 721, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.advantages__link {
+  text-decoration: none;
+  color: #6F73EE;
+  font-size: 12px;
+}
+
+/* line 727, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.fifth-section__title {
+  text-align: center;
+  line-height: 51px;
+  margin-bottom: 18px;
+}
+
+/* line 731, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.fifth-section__text {
+  text-align: center;
+  font-size: 20px;
+  margin-bottom: 51px;
+}
+
+/* line 735, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.fifth-section__buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+/* line 739, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.fifth-section__button {
+  min-width: 175px;
+  height: 53px;
+  font-size: 16px;
+  border-radius: 5px;
+  margin-right: 20px;
+  margin-bottom: 58px;
+}
+
+/* line 746, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.fifth-section__button:last-child {
+  margin-right: 0px;
+}
+
+/* line 748, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.fifth-section__button_hover {
+  border: 1.3px solid #6F73EE;
+  background: #FFFFFF;
+  color: #6F73EE;
+}
+
+/* line 752, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.fifth-section__button_not-hover {
+  border: none;
+  background: #F4F7FB;
+  color: #5D6C7B;
+}
+
+/* line 756, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.fifth-section__cards {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* line 760, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.cards-offers {
+  width: 350px;
+  min-height: 200px;
+  border: 1px solid #EAEBED;
+  border-radius: 10px;
+  padding: 26px 0 0 20px;
+  margin-right: 30px;
+  margin-bottom: 30px;
+}
+
+/* line 768, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.cards-offers:last-child {
+  background: #F4F7FB;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  margin-right: 0px;
+}
+
+/* line 775, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.cards-offers:nth-child(3) {
+  margin-right: 0px;
+}
+
+/* line 777, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.cards-offers:nth-last-child(-n+3) {
+  margin-bottom: 100px;
+}
+
+/* line 779, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.cards-offers__img {
+  width: 25px;
+  margin-bottom: 20px;
+}
+
+/* line 782, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.cards-offers__title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+/* line 786, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.cards-offers__text {
+  width: 310px;
+  font-size: 14px;
+  line-height: 18px;
+}
+
+/* line 790, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.cards-offers__text span {
+  color: #6F73EE;
+}
+
+/* line 792, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.cards-offers__link {
+  text-decoration: none;
+  color: #6F73EE;
+  font-size: 14px;
+}
+
+/* line 796, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.cards-offers__link img {
+  width: 11px;
+  margin: 0px;
+  margin-left: 8px;
+}
+
+/* line 800, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.cards-offers__bg-img {
+  width: 190px;
+  position: absolute;
+  top: 25px;
+  right: 0px;
+}
+
+/* line 806, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.footer {
+  min-height: 585px;
+  background: #F4F7FB;
+}
+
+/* line 809, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.footer__wrap-container {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 49px;
+}
+
+/* line 813, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.footer__main {
+  padding-top: 46px;
+}
+
+/* line 815, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.footer__wrap {
+  height: 97px;
+  background: #6F73EE;
+}
+
+/* line 818, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.footer__header {
+  height: 97px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+/* line 823, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.footer__title {
+  color: #FFFFFF;
+  font-size: 18px;
+  font-weight: bold;
+  line-height: 26px;
+  margin-right: 95px;
+}
+
+/* line 829, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.footer__email {
+  width: 410px;
+  height: 53px;
+  background: #8c8ff1;
+  border: none;
+  border-radius: 5px;
+  color: #FFFFFF;
+  font-size: 16px;
+  outline: none;
+  margin-right: 20px;
+  padding-left: 25px;
+}
+
+/* line 840, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.footer__email::placeholder {
+  color: #FFFFFF;
+}
+
+/* line 842, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.footer__button {
+  width: 140px;
+  height: 53px;
+  border: none;
+  border-radius: 5px;
+  background: #FFFFFF;
+  font-size: 16px;
+  color: #6F73EE;
+}
+
+/* line 850, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.footer__left-wrap {
+  margin-right: 110px;
+}
+
+/* line 852, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.footer__hr {
+  border: none;
+  opacity: 0.15;
+  border: 1px solid #5D6C7B;
+  margin-bottom: 36px;
+}
+
+/* line 858, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.left-wrap {
+  display: flex;
+  flex-direction: row;
+}
+
+/* line 862, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.product-catalog {
+  width: 140px;
+  height: 153px;
+  margin-right: 125px;
+}
+
+/* line 867, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.product-catalog__item:last-child {
+  margin-bottom: 0px;
+}
+
+/* line 869, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.product-catalog__title {
+  margin-bottom: 17px;
+}
+
+/* line 872, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.to-customers {
+  width: 254px;
+  height: 153px;
+}
+
+/* line 876, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.to-customers__item:last-child {
+  margin-bottom: 0px;
+}
+
+/* line 878, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.to-customers__wrapper {
+  display: flex;
+  flex-direction: row;
+}
+
+/* line 881, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.to-customers__list-1 {
+  margin-right: 44px;
+}
+
+/* line 883, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.to-customers__title {
+  margin-bottom: 17px;
+}
+
+/* line 886, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.title-footer {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* line 891, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.list-item {
+  font-size: 14px;
+  color: #5D6C7B;
+  margin-bottom: 10px;
+}
+
+/* line 896, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.right-wrap {
+  width: 491px;
+}
+
+/* line 898, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.right-wrap__header {
+  margin-bottom: 17px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* line 904, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.right-wrap__link {
+  font-size: 12px;
+  text-decoration: none;
+  color: #6F73EE;
+}
+
+/* line 908, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.right-wrap__phone-numbers {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 28px;
+}
+
+/* line 912, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.right-wrap__store-addresses {
+  display: flex;
+  flex-direction: row;
+}
+
+/* line 916, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.phone-numbers {
+  width: 142px;
+  height: 69px;
+}
+
+/* line 919, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.phone-numbers__title {
+  font-size: 12px;
+  margin-bottom: 7px;
+  line-height: 17px;
+}
+
+/* line 923, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.phone-numbers__numbers {
+  font-size: 16px;
+  color: #282739;
+  margin-bottom: 7px;
+  line-height: 17px;
+}
+
+/* line 928, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.phone-numbers__text {
+  font-size: 12px;
+  color: #5D6C7B;
+  line-height: 17px;
+}
+
+/* line 933, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.item-1 {
+  margin-right: 40px;
+}
+
+/* line 936, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.store-addresses {
+  min-width: 79px;
+  margin-right: 50px;
+}
+
+/* line 939, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.store-addresses:last-child {
+  margin-right: 0px;
+}
+
+/* line 941, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.store-addresses__addresses {
+  font-size: 14px;
+  line-height: 18px;
+  margin-bottom: 8px;
+}
+
+/* line 945, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.store-addresses__number {
+  font-size: 12px;
+  color: #5D6C7B;
+}
+
+/* line 949, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.social-links {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 34px;
+}
+
+/* line 954, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.social-links__social {
+  width: 150px;
+  height: 45px;
+  margin-right: 10px;
+}
+
+/* line 958, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.social-links__social:nth-child(3) {
+  margin-right: 127px;
+}
+
+/* line 960, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.social-links__links {
+  width: 123px;
+  height: 45px;
+  background: #FFFFFF;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+}
+
+/* line 970, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.social-links__links:last-child {
+  margin-right: 0px;
+}
+
+/* line 974, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.links__image {
+  margin-right: 8px;
+}
+
+/* line 976, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.links__text {
+  font-size: 14px;
+}
+
+/* line 978, ../Stepik/Проекты/Магазин/scooter_shop/src/sass/style.sass */
+.links__text span {
+  font-size: 10px;
+}
+
+/*# sourceMappingURL=style.css.map */
